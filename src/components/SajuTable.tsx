@@ -102,7 +102,12 @@ const SajuTable: React.FC<Props> = ({
                             )}
 
                             {cell.kind === "tile" && (
-                                <SajuTile title={(cell as any).title} char={cell.value ?? ""} sub={cell.sub} color={cell.color} />
+                                <SajuTile
+                                    title={cell.title ?? ""}
+                                    char={cell.value}
+                                    sub={cell.sub}
+                                    color={cell.color}
+                                />
                             )}
 
                             {cell.kind === "list" && (

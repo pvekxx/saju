@@ -207,7 +207,7 @@ export default function Home() {
           <div className="flex justify-center -translate-y-[3%]">
             <div className="w-[94%] border-4 border-[#1A2F49] flex flex-col bg-[#F5F3EC]">
               <div className="flex">
-                <div className="w-[2%] aspect-square border-r border-b border-[#2B557E] "></div>
+                <div className="w-[2%] aspect-square border-r border-b-1 border-[#2B557E] "></div>
                 <div className="flex-1 border-b border-[#2B557E] "></div>
                 <div className="w-[2%] aspect-square border-l border-b border-[#2B557E] "></div>
               </div>
